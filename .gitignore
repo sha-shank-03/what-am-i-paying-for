@@ -1,0 +1,6 @@
+node_modules/
+out/
+*.log
+.DS_Store
+# Never put a real bank statement in this folder.
+my-statements/

@@ -1,0 +1,17 @@
+{
+ "id": "us-haiku-code-1",
+ "file": "statement-us.csv",
+ "model": "haiku",
+ "arm": "code",
+ "rep": 1,
+ "answered": true,
+ "ran_code": true,
+ "tool_calls": 3,
+ "tools": {
+  "Read": 1,
+  "Bash": 2
+ },
+ "served_model": "claude-haiku-5-5",
+ "output_tokens": 24279,
+ "outside_paths": []
+}

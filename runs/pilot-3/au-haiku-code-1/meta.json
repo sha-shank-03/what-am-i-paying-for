@@ -1,0 +1,17 @@
+{
+ "id": "au-haiku-code-1",
+ "file": "statement-au.pdf",
+ "model": "haiku",
+ "arm": "code",
+ "rep": 1,
+ "answered": true,
+ "ran_code": true,
+ "tool_calls": 9,
+ "tools": {
+  "Read": 2,
+  "Bash": 7
+ },
+ "served_model": "claude-haiku-5-5",
+ "output_tokens": 33018,
+ "outside_paths": []
+}

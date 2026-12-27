@@ -1,0 +1,16 @@
+{
+ "id": "au-haiku-nocode-low-1",
+ "file": "statement-au.pdf",
+ "model": "haiku",
+ "arm": "nocode-low",
+ "rep": 1,
+ "answered": true,
+ "ran_code": false,
+ "tool_calls": 2,
+ "tools": {
+  "Read": 2
+ },
+ "served_model": "claude-haiku-5-5",
+ "output_tokens": 41745,
+ "outside_paths": []
+}

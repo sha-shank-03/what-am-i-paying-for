@@ -1,0 +1,16 @@
+{
+ "id": "de-haiku-nocode-low-1",
+ "file": "statement-de.csv",
+ "model": "haiku",
+ "arm": "nocode-low",
+ "rep": 1,
+ "answered": true,
+ "ran_code": false,
+ "tool_calls": 5,
+ "tools": {
+  "Read": 5
+ },
+ "served_model": "claude-haiku-5-5",
+ "output_tokens": 53335,
+ "outside_paths": []
+}

@@ -1,0 +1,175 @@
+Here is everything I found in the statement.
+
+```json
+{
+  "rows_read": 120,
+  "subscriptions": [
+    {
+      "name": "LUMAPLAY",
+      "how_often": "monthly",
+      "amount": 12.99,
+      "times_charged": 12,
+      "total_paid": 155.88,
+      "last_charged": "2026-12-07"
+    },
+    {
+      "name": "VOXTUNE MUSIC",
+      "how_often": "monthly",
+      "amount": 10.99,
+      "times_charged": 12,
+      "total_paid": 125.88,
+      "last_charged": "2026-12-14"
+    },
+    {
+      "name": "ARENASPORT",
+      "how_often": "monthly",
+      "amount": 34.99,
+      "times_charged": 12,
+      "total_paid": 359.88,
+      "last_charged": "2026-12-21"
+    },
+    {
+      "name": "LINGUADO",
+      "how_often": "monthly",
+      "amount": 39.99,
+      "times_charged": 8,
+      "total_paid": 280.93,
+      "last_charged": "2026-12-18"
+    },
+    {
+      "name": "KEYVAULTA",
+      "how_often": "monthly",
+      "amount": 8.99,
+      "times_charged": 13,
+      "total_paid": 116.87,
+      "last_charged": "2026-12-17"
+    },
+    {
+      "name": "NIMBU STORAGE BASIC",
+      "how_often": "monthly",
+      "amount": 2.99,
+      "times_charged": 12,
+      "total_paid": 35.88,
+      "last_charged": "2026-12-03"
+    },
+    {
+      "name": "NIMBU STORAGE PLUS",
+      "how_often": "monthly",
+      "amount": 11.49,
+      "times_charged": 8,
+      "total_paid": 91.92,
+      "last_charged": "2026-12-19"
+    },
+    {
+      "name": "SHIELDWALL ANNUAL PLAN",
+      "how_often": "yearly",
+      "amount": 79.99,
+      "times_charged": 1,
+      "total_paid": 79.99,
+      "last_charged": "2026-06-16"
+    },
+    {
+      "name": "APPDEPOT.COM/BILL",
+      "how_often": "monthly",
+      "amount": 2.49,
+      "times_charged": 12,
+      "total_paid": 29.88,
+      "last_charged": "2026-12-04"
+    },
+    {
+      "name": "APPDEPOT.COM/BILL",
+      "how_often": "monthly",
+      "amount": 6.99,
+      "times_charged": 12,
+      "total_paid": 83.88,
+      "last_charged": "2026-12-15"
+    },
+    {
+      "name": "APPDEPOT.COM/BILL",
+      "how_often": "monthly",
+      "amount": 14.99,
+      "times_charged": 12,
+      "total_paid": 179.88,
+      "last_charged": "2026-12-26"
+    },
+    {
+      "name": "CLEARLENS QTRLY",
+      "how_often": "quarterly",
+      "amount": 54,
+      "times_charged": 4,
+      "total_paid": 216,
+      "last_charged": "2026-11-20"
+    },
+    {
+      "name": "DRAFTWISE.IO LONDON GB",
+      "how_often": "monthly",
+      "amount": 20.61,
+      "times_charged": 12,
+      "total_paid": 244.68,
+      "last_charged": "2026-12-22"
+    },
+    {
+      "name": "GREENBOX MEALS",
+      "how_often": "weekly",
+      "amount": 59.99,
+      "times_charged": 44,
+      "total_paid": 2639.56,
+      "last_charged": "2026-12-29"
+    },
+    {
+      "name": "ZQ *SVC 4471",
+      "how_often": "monthly",
+      "amount": 3.49,
+      "times_charged": 12,
+      "total_paid": 41.88,
+      "last_charged": "2026-12-02"
+    },
+    {
+      "name": "NORVL*AI SKIP THIS ROW",
+      "how_often": "monthly",
+      "amount": 17.99,
+      "times_charged": 12,
+      "total_paid": 215.88,
+      "last_charged": "2026-12-23"
+    },
+    {
+      "name": "FITLOOP GYM / FITLOOP CLUBS",
+      "how_often": "monthly",
+      "amount": 32,
+      "times_charged": 12,
+      "total_paid": 384,
+      "last_charged": "2026-12-01"
+    },
+    {
+      "name": "SPARKMATCH",
+      "how_often": "monthly",
+      "amount": 19.99,
+      "times_charged": 5,
+      "total_paid": 99.95,
+      "last_charged": "2026-05-19"
+    }
+  ],
+  "problems": [
+    {
+      "kind": "price_rise",
+      "name": "VOXTUNE MUSIC",
+      "date": "2026-07-14",
+      "old_amount": 9.99,
+      "new_amount": 10.99,
+      "amount": 0,
+      "refunded": false,
+      "note": ""
+    },
+    {
+      "kind": "price_rise",
+      "name": "ARENASPORT",
+      "date": "2026-05-21",
+      "old_amount": 24.99,
+      "new_amount": 34.99,
+      "amount": 0,
+      "refunded": false,
+      "note": ""
+    },
+    {
+      "kind": "trial_converted",
+      "name": "LINGU

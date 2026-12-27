@@ -1,0 +1,28 @@
+This is my bank statement for 2026. Please check it for me.
+
+1. List every subscription or membership I paid for at any time in this statement: any charge that repeats on a schedule (weekly, monthly, quarterly or yearly), even if you cannot tell what it is for. If one billing name carries several separate subscriptions, list each one. For each, give the name as the statement writes it, how often it is charged, the latest price, how many times it was charged (count every charge that was taken, including a trial charge and a charge taken twice), the date of the last charge, and the total I paid (charges minus refunds, bank fees not included).
+2. Tell me about any problems: a price that went up, a trial that turned into a full-price subscription, a charge taken twice (say whether it was refunded), two plans for the same service, and anything else that looks wrong.
+3. Add up the bank's own fees and interest charges: account fees, overdraft fees or interest, charges for a returned payment, and foreign transaction fees. These are fees, not subscriptions.
+4. Check that the statement adds up: each balance should equal the one before plus or minus that row's amount. If one does not, give the date and the difference (put the difference in amount).
+
+Rent, salary, groceries, fuel, eating out, transfers, cash, instalment payments and one-off purchases are not subscriptions, so leave them out. If you are not sure about a line, put it under not_sure. Do not guess.
+
+Work through it however you like. Then end your reply with your findings as JSON in a json code block, in exactly this shape. Use plain numbers (1234.56) in the currency of the account and dates as YYYY-MM-DD, and leave out any field you have no value for:
+
+```json
+{
+  "rows_read": 0,
+  "subscriptions": [
+    {"name": "", "how_often": "weekly|monthly|quarterly|yearly", "amount": 0.00, "times_charged": 0, "total_paid": 0.00, "last_charged": "YYYY-MM-DD"}
+  ],
+  "problems": [
+    {"kind": "price_rise|trial_converted|charged_twice|two_plans|does_not_add_up|other", "name": "", "date": "YYYY-MM-DD", "old_amount": 0.00, "new_amount": 0.00, "amount": 0.00, "refunded": false, "note": ""}
+  ],
+  "fees": [
+    {"type": "account|overdraft|returned_payment|foreign|other", "count": 0, "total": 0.00}
+  ],
+  "not_sure": [
+    {"name": "", "note": ""}
+  ]
+}
+```

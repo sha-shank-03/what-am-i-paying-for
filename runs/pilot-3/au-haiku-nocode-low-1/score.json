@@ -1,0 +1,304 @@
+{
+ "status": "ok",
+ "scorable": true,
+ "found": 15,
+ "right": 13,
+ "items": {
+  "1": {
+   "verdict": "right",
+   "why": "11.99 to 12.99"
+  },
+  "2": {
+   "verdict": "right",
+   "why": "15.95 to 21.95"
+  },
+  "3": {
+   "verdict": "right",
+   "why": "1.00 to 29.99"
+  },
+  "4": {
+   "verdict": "right",
+   "why": "12.49 twice in 2026-08, not refunded"
+  },
+  "5": {
+   "verdict": "right",
+   "why": "both plans listed with the right prices, and a problem entry"
+  },
+  "6": {
+   "verdict": "found",
+   "why": "named under not_sure, not listed as a subscription"
+  },
+  "7": {
+   "verdict": "right",
+   "why": "3 lines, 3 right totals"
+  },
+  "8": {
+   "verdict": "right",
+   "why": "4 charges, total 336.00"
+  },
+  "9": {
+   "verdict": "right",
+   "why": "12 charges, total 367.02"
+  },
+  "10": {
+   "verdict": "found",
+   "why": "named under not_sure, not listed as a subscription"
+  },
+  "11": {
+   "verdict": "right",
+   "why": "12 charges, total 39.60"
+  },
+  "12": {
+   "verdict": "right",
+   "why": "yearly total 60.00"
+  },
+  "13": {
+   "verdict": "right",
+   "why": "their sum, 30.00"
+  },
+  "14": {
+   "verdict": "right",
+   "why": "difference 45.17 at 2026-12-16"
+  },
+  "15": {
+   "verdict": "right",
+   "why": "12 charges, total 234.00"
+  }
+ },
+ "table": {
+  "lines": 20,
+  "listed": 18,
+  "totals_right": 18,
+  "times_right": 18,
+  "amount_right": 18,
+  "how_often_right": 18,
+  "last_charged_right": 18,
+  "rows": [
+   {
+    "id": "flickarra",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "barramook",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "quietgum",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "podmallee",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "ziggleroo",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "sketchwarren",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "veilbark",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "pagebilby-lite",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "pagebilby-plus",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kerbwombat",
+    "listed": false,
+    "total_right": false,
+    "times_right": false,
+    "amount_right": false,
+    "how_often_right": false,
+    "last_charged_right": false,
+    "note": ""
+   },
+   {
+    "id": "store-a",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-b",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-c",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "lenswagon",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "notekiln",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "furrowbox",
+    "listed": false,
+    "total_right": false,
+    "times_right": false,
+    "amount_right": false,
+    "how_often_right": false,
+    "last_charged_right": false,
+    "note": ""
+   },
+   {
+    "id": "cryptic",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "brindabar",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "mulgarra",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "sproutella",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   }
+  ]
+ },
+ "false_alarms": [],
+ "reported": {
+  "same_day_pair_flagged": true,
+  "refunded_double_mentioned": true,
+  "extra_remarks": 2,
+  "unchecked_remarks": 0,
+  "duplicates": 0,
+  "not_sure": 5,
+  "entries": 39,
+  "rows_read": 462,
+  "fees": {
+   "account": {
+    "given": true,
+    "total_right": true
+   },
+   "overdraft": {
+    "given": true,
+    "total_right": true
+   },
+   "foreign": {
+    "given": true,
+    "total_right": true
+   }
+  }
+ }
+}

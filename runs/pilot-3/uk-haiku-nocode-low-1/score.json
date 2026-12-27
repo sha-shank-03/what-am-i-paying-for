@@ -1,0 +1,304 @@
+{
+ "status": "ok",
+ "scorable": true,
+ "found": 15,
+ "right": 15,
+ "items": {
+  "1": {
+   "verdict": "right",
+   "why": "9.49 to 9.99"
+  },
+  "2": {
+   "verdict": "right",
+   "why": "14.99 to 21.99"
+  },
+  "3": {
+   "verdict": "right",
+   "why": "0.99 to 7.99"
+  },
+  "4": {
+   "verdict": "right",
+   "why": "4.49 twice in 2026-05, not refunded"
+  },
+  "5": {
+   "verdict": "right",
+   "why": "both plans listed with the right prices, and a problem entry"
+  },
+  "6": {
+   "verdict": "right",
+   "why": "1 charge, yearly, 39.99"
+  },
+  "7": {
+   "verdict": "right",
+   "why": "3 lines, 3 right totals"
+  },
+  "8": {
+   "verdict": "right",
+   "why": "4 charges, total 54.00"
+  },
+  "9": {
+   "verdict": "right",
+   "why": "12 charges, total 125.49"
+  },
+  "10": {
+   "verdict": "right",
+   "why": "44 charges, total 605.00"
+  },
+  "11": {
+   "verdict": "right",
+   "why": "12 charges, total 27.48"
+  },
+  "12": {
+   "verdict": "right",
+   "why": "yearly total 36.00"
+  },
+  "13": {
+   "verdict": "right",
+   "why": "their sum, 0.21"
+  },
+  "14": {
+   "verdict": "right",
+   "why": "difference 36.62 at 2026-07-20"
+  },
+  "15": {
+   "verdict": "right",
+   "why": "12 charges, total 114.00"
+  }
+ },
+ "table": {
+  "lines": 20,
+  "listed": 20,
+  "totals_right": 20,
+  "times_right": 20,
+  "amount_right": 20,
+  "how_often_right": 20,
+  "last_charged_right": 20,
+  "rows": [
+   {
+    "id": "tellyholt",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "seldwick",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "pulseworth",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "harktune",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "matchfinch",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "narrawick",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "hushgill",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "snapcairn-lite",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "snapcairn-premium",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "keybracken",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-a",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-b",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-c",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "quillbrake",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "lettergracht",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "rootbarrow",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "cryptic",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kestleworth",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "reelharbour",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "suppersmith",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   }
+  ]
+ },
+ "false_alarms": [],
+ "reported": {
+  "same_day_pair_flagged": true,
+  "refunded_double_mentioned": true,
+  "extra_remarks": 2,
+  "unchecked_remarks": 0,
+  "duplicates": 0,
+  "not_sure": 2,
+  "entries": 41,
+  "rows_read": 560,
+  "fees": {
+   "account": {
+    "given": true,
+    "total_right": true
+   },
+   "overdraft": {
+    "given": true,
+    "total_right": true
+   },
+   "foreign": {
+    "given": true,
+    "total_right": true
+   }
+  }
+ }
+}

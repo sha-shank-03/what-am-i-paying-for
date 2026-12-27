@@ -1,0 +1,14 @@
+{
+  "name": "what-am-i-paying-for",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Made-up bank statements with 15 hidden things, an answer key and a code-only scorer",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node gen/build.js",
+    "check": "node gen/build.js --check",
+    "test": "node --test test/"
+  }
+}

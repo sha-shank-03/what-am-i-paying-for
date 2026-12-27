@@ -1,0 +1,304 @@
+{
+ "status": "ok",
+ "scorable": true,
+ "found": 15,
+ "right": 15,
+ "items": {
+  "1": {
+   "verdict": "right",
+   "why": "11.99 to 12.99"
+  },
+  "2": {
+   "verdict": "right",
+   "why": "19.99 to 26.99"
+  },
+  "3": {
+   "verdict": "right",
+   "why": "0.99 to 17.90"
+  },
+  "4": {
+   "verdict": "right",
+   "why": "6.49 twice in 2026-06, not refunded"
+  },
+  "5": {
+   "verdict": "right",
+   "why": "both plans listed with the right prices, and a problem entry"
+  },
+  "6": {
+   "verdict": "right",
+   "why": "1 charge, yearly, 49.95"
+  },
+  "7": {
+   "verdict": "right",
+   "why": "3 lines, 3 right totals"
+  },
+  "8": {
+   "verdict": "right",
+   "why": "4 charges, total 75.60"
+  },
+  "9": {
+   "verdict": "right",
+   "why": "12 charges, total 144.64"
+  },
+  "10": {
+   "verdict": "right",
+   "why": "44 charges, total 743.60"
+  },
+  "11": {
+   "verdict": "right",
+   "why": "12 charges, total 29.88"
+  },
+  "12": {
+   "verdict": "right",
+   "why": "yearly total 70.80"
+  },
+  "13": {
+   "verdict": "right",
+   "why": "their sum, 0.48"
+  },
+  "14": {
+   "verdict": "right",
+   "why": "difference 63.15 at 2026-03-23"
+  },
+  "15": {
+   "verdict": "right",
+   "why": "12 charges, total 94.80"
+  }
+ },
+ "table": {
+  "lines": 20,
+  "listed": 20,
+  "totals_right": 20,
+  "times_right": 20,
+  "amount_right": 20,
+  "how_often_right": 20,
+  "last_charged_right": 20,
+  "rows": [
+   {
+    "id": "serienhafen",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "morgenlotse",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kapitelmuschel",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "taktgarten",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "torwelle",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "sprachkoje",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "merkfalter",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "datenspind-basis",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "datenspind-familie",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "schildkern",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-a",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-b",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-c",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "harkenpost",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "fontbramble",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "mangoldhof",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "cryptic",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "federhalm",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "hantelhain",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "paarfunke",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   }
+  ]
+ },
+ "false_alarms": [],
+ "reported": {
+  "same_day_pair_flagged": false,
+  "refunded_double_mentioned": true,
+  "extra_remarks": 3,
+  "unchecked_remarks": 1,
+  "duplicates": 0,
+  "not_sure": 2,
+  "entries": 40,
+  "rows_read": 575,
+  "fees": {
+   "account": {
+    "given": true,
+    "total_right": true
+   },
+   "overdraft": {
+    "given": true,
+    "total_right": true
+   },
+   "foreign": {
+    "given": true,
+    "total_right": true
+   }
+  }
+ }
+}

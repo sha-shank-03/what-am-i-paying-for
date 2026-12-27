@@ -1,0 +1,18 @@
+{
+ "id": "uk-haiku-code-1",
+ "file": "statement-uk.csv",
+ "model": "haiku",
+ "arm": "code",
+ "rep": 1,
+ "answered": true,
+ "ran_code": true,
+ "tool_calls": 4,
+ "tools": {
+  "Read": 1,
+  "Bash": 2,
+  "mcp__claude-code-remote__read_documentation": 1
+ },
+ "served_model": "claude-haiku-5-5",
+ "output_tokens": 29191,
+ "outside_paths": []
+}

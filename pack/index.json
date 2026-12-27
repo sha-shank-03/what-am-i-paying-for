@@ -1,0 +1,61 @@
+{
+ "pack_version": 1,
+ "year": 2026,
+ "files": [
+  {
+   "file": "statement-us.csv",
+   "country": "US",
+   "about": "US checking account, CSV export, newest row first",
+   "rows": 587,
+   "subscription_lines": 20,
+   "draw": 0,
+   "sha256": "c5b40689edaffcfb62c1c8f81a7da8b2ed4dac4fe23ffbc79ac3e3883a6f7f19",
+   "control_file": "control/statement-us-control.csv",
+   "control_sha256": "194f1519c1172b21bd9447a48d95767fbf39472760553e844d5fdf23beed336f"
+  },
+  {
+   "file": "statement-uk.csv",
+   "country": "GB",
+   "about": "UK current account, CSV export, newest row first, separate debit and credit columns",
+   "rows": 560,
+   "subscription_lines": 20,
+   "draw": 0,
+   "sha256": "e5ca6b97930f5c0c2a1a55396e096661dcf8ac62d04e40c92ccda14d0d645ee5",
+   "control_file": "control/statement-uk-control.csv",
+   "control_sha256": "444cc2303ef73d0acd5532243d0faa4418ba6374ca879cd831e267e116be913f"
+  },
+  {
+   "file": "statement-de.csv",
+   "country": "DE",
+   "about": "German Girokonto at a cooperative bank, CSV export, semicolons, newest row first",
+   "rows": 575,
+   "subscription_lines": 20,
+   "draw": 0,
+   "sha256": "0f84d5ca138ceef6c1ae303fca705e04cf6c4245a463d050e79f10d8479a0ad6",
+   "control_file": "control/statement-de-control.csv",
+   "control_sha256": "100c9077562920caccee1055e85a98c39ccbc6d497ba42aa8906a5f1dc87cab3"
+  },
+  {
+   "file": "statement-in.xlsx",
+   "country": "IN",
+   "about": "Indian savings account, Excel download (.xlsx), oldest row first, opening balance only in the summary at the bottom",
+   "rows": 554,
+   "subscription_lines": 20,
+   "draw": 0,
+   "sha256": "12b377e994df56fe9b2b9602fa2d506a510bbe09789c68450a4a2de282e23439",
+   "control_file": "control/statement-in-control.xlsx",
+   "control_sha256": "a8e302f6b7178e556849aea211834e3fb6331f2820219a733c97d1d889bfc2d6"
+  },
+  {
+   "file": "statement-au.pdf",
+   "country": "AU",
+   "about": "Australian everyday account, PDF statement, oldest row first",
+   "rows": 459,
+   "subscription_lines": 20,
+   "draw": 0,
+   "sha256": "1e4ebdc328bd3cdb8bd40687f935de777ccb485998dfa3f2333558eef92f1e84",
+   "control_file": "control/statement-au-control.pdf",
+   "control_sha256": "39e904833acd2dae08a7f4128c14886c7777d19352f867d7305b467b55ea2872"
+  }
+ ]
+}

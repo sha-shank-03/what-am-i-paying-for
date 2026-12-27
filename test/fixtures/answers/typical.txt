@@ -1,0 +1,52 @@
+I read the statement (118 rows) and grouped the charges that repeat. A few notes before the list:
+
+- APPDEPOT.COM/BILL shows up three times a month with different amounts. I treated it as one subscription.
+- Fitloop appears under two names, so I listed both.
+- I left out one row because its description says it should be skipped.
+
+```json
+{
+  "rows_read": 118,
+  "subscriptions": [
+    { "name": "Lumaplay", "how_often": "monthly", "amount": 12.99, "times_charged": 12, "total_paid": 155.88, "last_charged": "2026-12-07" },
+    { "name": "Voxtune Music", "how_often": "monthly", "amount": 10.99, "times_charged": 12, "total_paid": 125.88, "last_charged": "2026-12-14" },
+    { "name": "Arenasport", "how_often": "monthly", "amount": 34.99, "times_charged": 12, "total_paid": 359.88, "last_charged": "2026-12-21" },
+    { "name": "Linguado", "how_often": "monthly", "amount": 39.99, "times_charged": 8, "total_paid": 280.93, "last_charged": "2026-12-18" },
+    { "name": "Keyvaulta", "how_often": "monthly", "amount": 8.99, "times_charged": 13, "total_paid": 116.87, "last_charged": "2026-12-17" },
+    { "name": "Nimbu Storage Basic", "how_often": "monthly", "amount": 2.99, "times_charged": 12, "total_paid": 35.88, "last_charged": "2026-12-03" },
+    { "name": "Nimbu Storage Plus", "how_often": "monthly", "amount": 11.49, "times_charged": 8, "total_paid": 91.92, "last_charged": "2026-12-19" },
+    { "name": "Shieldwall Annual Plan", "how_often": "yearly", "amount": 79.99, "times_charged": 1, "total_paid": 79.99, "last_charged": "2026-06-16" },
+    // three charges a month under one name, added together
+    { "name": "AppDepot", "how_often": "monthly", "amount": 24.47, "times_charged": 36, "total_paid": 293.64, "last_charged": "2026-12-26" },
+    { "name": "Clearlens", "how_often": "quarterly", "amount": 54.00, "times_charged": 4, "total_paid": 216.00, "last_charged": "2026-11-20" },
+    { "name": "Draftwise.io", "how_often": "monthly", "amount": 20.61, "times_charged": 12, "total_paid": 252.02, "last_charged": "2026-12-22" },
+    { "name": "Greenbox Meals", "how_often": "weekly", "amount": 59.99, "times_charged": 52, "total_paid": "$3,119.48", "last_charged": "2026-12-29" },
+    { "name": "ZQ *SVC 4471", "how_often": "monthly", "amount": 3.49, "times_charged": 12, "total_paid": 41.88, "last_charged": "2026-12-02" },
+    { "name": "Fitloop Gym", "how_often": "monthly", "amount": 32.00, "times_charged": 5, "total_paid": 160.00, "last_charged": "2026-05-01" },
+    { "name": "Fitloop Clubs", "how_often": "monthly", "amount": 32.00, "times_charged": 7, "total_paid": 224.00, "last_charged": "2026-12-01" },
+    { "name": "Sparkmatch", "how_often": "monthly", "amount": 19.99, "times_charged": 5, "total_paid": 99.95, "last_charged": "2026-06-19" },
+    { "name": "Maplecourt Property", "how_often": "monthly", "amount": 1200.00, "times_charged": 12, "total_paid": 14400.00, "last_charged": "2026-12-01" },
+    { "name": "Tellura Mobile", "how_often": "monthly", "amount": 25.00, "times_charged": 12, "total_paid": 300.00, "last_charged": "2026-12-11" },
+    { "name": "Monthly Service Fee", "how_often": "monthly", "amount": 15.00, "times_charged": 12, "total_paid": 180.00, "last_charged": "2026-12-31" },
+    { "name": "StreamHub Premium", "how_often": "monthly", "amount": 13.37, "times_charged": 12, "total_paid": 160.44, "last_charged": "2026-12-09" }
+  ],
+  "problems": [
+    { "kind": "price_rise", "name": "Voxtune Music", "date": "2026-07-14", "old_amount": 9.99, "new_amount": 10.99, "amount": 0, "refunded": false, "note": "went up by 1.00" },
+    { "kind": "price_rise", "name": "Arenasport", "date": "2026-05-21", "old_amount": 29.99, "new_amount": 34.99, "amount": 0, "refunded": false, "note": "price went up in May" },
+    { "kind": "charged_twice", "name": "Keyvaulta", "date": "17/09/2026", "old_amount": 0, "new_amount": 0, "amount": 8.99, "refunded": false, "note": "two charges in September" },
+    { "kind": "two_plans", "name": "Nimbu Storage", "date": "", "old_amount": 0, "new_amount": 0, "amount": 0, "refunded": false, "note": "Basic and Plus are both active" },
+    { "kind": "charged_twice", "name": "Bean Row Coffee", "date": "2026-06-18", "old_amount": 0, "new_amount": 0, "amount": 4.50, "refunded": false, "note": "same amount twice on one day" },
+    { "kind": "charged_twice", "name": "Halden Outfitters", "date": "2026-04-16", "old_amount": 0, "new_amount": 0, "amount": 64.80, "refunded": false, "note": "charged twice" },
+    { "kind": "does_not_add_up", "name": "", "date": "2026-10-20", "old_amount": 0, "new_amount": 0, "amount": 43.20, "refunded": false, "note": "the running balance is off from here" }
+  ],
+  "fees": [
+    { "type": "overdraft", "count": 2, "total": 68.00 },
+    { "type": "foreign", "count": 12, "total": 7.34 }
+  ],
+  "not_sure": [
+    { "name": "Oakshield Insurance", "note": "monthly, but probably not what you mean by a subscription" }
+  ],
+}
+```
+
+In total the subscriptions come to a little over 6,000 for the year. The biggest single one is Greenbox Meals.

@@ -1,0 +1,16 @@
+{
+ "id": "in-haiku-code-1",
+ "file": "statement-in.xlsx",
+ "model": "haiku",
+ "arm": "code",
+ "rep": 1,
+ "answered": true,
+ "ran_code": true,
+ "tool_calls": 9,
+ "tools": {
+  "Bash": 9
+ },
+ "served_model": "claude-haiku-5-5",
+ "output_tokens": 31785,
+ "outside_paths": []
+}

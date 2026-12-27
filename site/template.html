@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statement test scorecard</title>
+<meta name="claude:search" content="A scorecard for the bank statement test. Pick one of five made-up bank statements, copy the fixed prompt, paste the reply an AI chat gave, and see how many of the 15 hidden things it found, with right figures, and how many false alarms it raised. Scoring runs in the browser and nothing is uploaded. Looks like green-bar ledger paper with monospace figures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout idea: one 760px column on ledger paper. Three numbered steps, then the scorecard printed as a green-bar statement. */
+:root {
+  --paper: #f1f5f0;
+  --surface: #ffffff;
+  --bar: #e7f0e7;
+  --ink: #14211b;
+  --muted: #55665c;
+  --rule: #c7d5ca;
+  --accent: #0b6b4f;
+  --accent-ink: #ffffff;
+  --good: #17703f;
+  --good-bg: #dff1e5;
+  --warn: #8a5600;
+  --warn-bg: #fbecc8;
+  --bad: #ad2318;
+  --bad-bg: #fbe0dc;
+  --idle: #55665c;
+  --idle-bg: #e4e9e5;
+  --display: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0f1513;
+    --surface: #161f1b;
+    --bar: #1b2721;
+    --ink: #e5eee8;
+    --muted: #9bafa3;
+    --rule: #2b3a32;
+    --accent: #5ccfa2;
+    --accent-ink: #06231a;
+    --good: #6fd79a;
+    --good-bg: #143524;
+    --warn: #f1b95c;
+    --warn-bg: #3a2c0c;
+    --bad: #ff9184;
+    --bad-bg: #44191a;
+    --idle: #9bafa3;
+    --idle-bg: #232e29;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1513;
+  --surface: #161f1b;
+  --bar: #1b2721;
+  --ink: #e5eee8;
+  --muted: #9bafa3;
+  --rule: #2b3a32;
+  --accent: #5ccfa2;
+  --accent-ink: #06231a;
+  --good: #6fd79a;
+  --good-bg: #143524;
+  --warn: #f1b95c;
+  --warn-bg: #3a2c0c;
+  --bad: #ff9184;
+  --bad-bg: #44191a;
+  --idle: #9bafa3;
+  --idle-bg: #232e29;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16px/1.5 var(--body);
+}
+.page { max-width: 760px; margin: 0 auto; padding: 28px 16px 56px; display: flex; flex-direction: column; gap: 28px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+h1 { font: 600 clamp(1.5rem, 4.6vw, 2.05rem)/1.15 var(--display); letter-spacing: -0.02em; }
+h2 { font: 600 1.02rem/1.3 var(--display); }
+p { margin: 0; }
+.lede { color: var(--muted); max-width: 62ch; margin-top: 10px; }
+.kicker { font: 500 0.76rem/1 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+
+.steps { display: flex; flex-direction: column; gap: 14px; }
+.step { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 16px; display: grid; grid-template-columns: 2.1rem 1fr; gap: 4px 12px; }
+.step-no { font: 600 1.25rem/1.3 var(--display); color: var(--accent); }
+.step-body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.hint { color: var(--muted); font-size: 0.92rem; max-width: 62ch; }
+
+.files { display: flex; flex-wrap: wrap; gap: 8px; }
+.file { position: relative; }
+.file input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.file span { display: block; padding: 8px 12px; border: 1px solid var(--rule); border-radius: 8px; font: 500 0.86rem/1.25 var(--display); background: var(--paper); }
+.file small { display: block; font: 400 0.74rem/1.3 var(--body); color: var(--muted); }
+.file input:checked + span { border-color: var(--accent); background: var(--bar); box-shadow: inset 0 0 0 1px var(--accent); }
+.file input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.get { font-size: 0.92rem; }
+.get a { color: var(--accent); font-weight: 500; }
+
+button { font: 500 0.9rem/1 var(--body); border-radius: 8px; border: 1px solid var(--accent); padding: 10px 14px; cursor: pointer; background: var(--accent); color: var(--accent-ink); }
+button.quiet { background: transparent; color: var(--accent); }
+button:focus-visible, textarea:focus-visible, input[type="text"]:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.said { font: 400 0.82rem/1.3 var(--display); color: var(--muted); }
+
+details { border: 1px dashed var(--rule); border-radius: 8px; padding: 8px 12px; }
+summary { cursor: pointer; font-size: 0.9rem; color: var(--muted); }
+pre { margin: 10px 0 2px; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 0.78rem/1.5 var(--display); max-height: 260px; overflow: auto; }
+
+label { font: 500 0.86rem/1.3 var(--body); }
+textarea, input[type="text"] { width: 100%; border: 1px solid var(--rule); border-radius: 8px; background: var(--paper); color: var(--ink); padding: 10px 12px; font: 400 16px/1.45 var(--display); }
+textarea { min-height: 150px; resize: vertical; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.tag { align-self: flex-start; font: 500 0.72rem/1 var(--display); letter-spacing: 0.05em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; background: var(--warn-bg); color: var(--warn); }
+.tag[hidden] { display: none; }
+
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.card-head { padding: 16px; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--rule); }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--rule); }
+.tile { padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; border-right: 1px solid var(--rule); }
+.tile:last-child { border-right: 0; }
+.tile b { font: 600 1.7rem/1 var(--display); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.tile b i { font-style: normal; font-weight: 400; font-size: 0.95rem; color: var(--muted); }
+.tile span { font-size: 0.8rem; color: var(--muted); line-height: 1.3; }
+@media (max-width: 560px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile:nth-child(2) { border-right: 0; }
+  .tile:nth-child(-n+2) { border-bottom: 1px solid var(--rule); }
+}
+
+.items { list-style: none; margin: 0; padding: 0; }
+.items li { display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto; gap: 2px 10px; padding: 10px 16px; align-items: start; }
+.items li:nth-child(odd) { background: var(--bar); }
+.items .no { font: 500 0.86rem/1.5 var(--display); color: var(--muted); font-variant-numeric: tabular-nums; }
+.items .what { font-weight: 500; }
+.items .why { grid-column: 2 / -1; color: var(--muted); font-size: 0.86rem; overflow-wrap: anywhere; }
+.chip { font: 500 0.72rem/1 var(--display); letter-spacing: 0.04em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; white-space: nowrap; }
+.chip.right { background: var(--good-bg); color: var(--good); }
+.chip.found { background: var(--warn-bg); color: var(--warn); }
+.chip.missed { background: var(--bad-bg); color: var(--bad); }
+.chip.not_scored { background: var(--idle-bg); color: var(--idle); }
+@media (max-width: 560px) {
+  .items li { grid-template-columns: 2rem minmax(0, 1fr); }
+  .items .chip { grid-column: 2; justify-self: start; }
+}
+.block { padding: 14px 16px; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 8px; }
+.block ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; }
+.block p { font-size: 0.9rem; }
+.empty { padding: 22px 16px; color: var(--muted); }
+footer { color: var(--muted); font-size: 0.86rem; display: flex; flex-direction: column; gap: 6px; max-width: 62ch; }
+@media (prefers-reduced-motion: no-preference) { button { transition: filter 120ms; } button:hover { filter: brightness(1.08); } }
+</style>
+</head>
+<body data-pack-base="__PACK_BASE__">
+<div class="page">
+  <header>
+    <p class="kicker">Bank statement test</p>
+    <h1>Did the AI find what the statement was hiding?</h1>
+    <p class="lede">Five made-up bank statements each hide the same 15 things: price rises, a double charge, a trial that turned into a bill, bank fees, a balance that does not add up. Give one to an AI chat with the prompt below, paste its reply here and see the score. The scoring is plain code that runs on this page. Nothing you paste leaves your device.</p>
+  </header>
+
+  <main class="steps">
+    <section class="step" aria-labelledby="s1">
+      <div class="step-no" aria-hidden="true">1</div>
+      <div class="step-body">
+        <h2 id="s1">Pick a statement and attach it to a new chat</h2>
+        <div class="files" role="radiogroup" aria-labelledby="s1" id="files"></div>
+        <p class="get" id="get"></p>
+        <p class="hint">Every bank, person and merchant in these files is invented. Use a fresh chat with no other instructions, and note which product and model answered.</p>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="s2">
+      <div class="step-no" aria-hidden="true">2</div>
+      <div class="step-body">
+        <h2 id="s2">Send this exact prompt with the file</h2>
+        <div class="row">
+          <button type="button" id="copy-prompt">Copy the prompt</button>
+          <span class="said" id="copy-prompt-said" role="status"></span>
+        </div>
+        <details>
+          <summary>Read the prompt</summary>
+          <pre id="prompt-text"></pre>
+        </details>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="s3">
+      <div class="step-no" aria-hidden="true">3</div>
+      <div class="step-body">
+        <h2 id="s3">Paste the whole reply</h2>
+        <span class="tag" id="example-tag">Example reply, made up</span>
+        <div class="field">
+          <label for="reply">The AI's reply, including the JSON block at its end</label>
+          <textarea id="reply" spellcheck="false" autocomplete="off"></textarea>
+        </div>
+        <div class="field">
+          <label for="which-ai">Which AI answered? Product, plan and the model it showed</label>
+          <input type="text" id="which-ai" autocomplete="off" placeholder="for example: free plan, model name as shown, 27 Dec 2026">
+        </div>
+        <div class="row">
+          <button type="button" class="quiet" id="clear">Clear the box</button>
+          <button type="button" class="quiet" id="load-example">Load the example</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="card" aria-labelledby="result-title" id="result">
+    <div class="card-head">
+      <h2 id="result-title">Scorecard</h2>
+      <p class="hint" id="result-sub"></p>
+    </div>
+    <div id="result-body"></div>
+  </section>
+
+  <footer>
+    <p>How to read it: <strong>right</strong> means found with the right figures, <strong>found, not exact</strong> means spotted, but with a wrong, missing, merged or split figure, or only put under "not sure", <strong>missed</strong> means not there. A false alarm is something flagged that the statement does not support.</p>
+    <p>One run says little. The same AI can score differently on the same file, so run it a few times before you compare.</p>
+  </footer>
+</div>
+
+<script type="application/json" id="data-keys">__KEYS_JSON__</script>
+<script type="application/json" id="data-text">__TEXT_JSON__</script>
+<script type="module">
+const parse = (() => {
+/*__PARSE__*/
+  return { __PARSE_NAMES__ };
+})();
+const scorer = (() => {
+  const { __PARSE_NAMES__ } = parse;
+/*__SCORE__*/
+  return { scoreAnswer, formatReport };
+})();
+
+const KEYS = JSON.parse(document.getElementById('data-keys').textContent);
+const TEXT = JSON.parse(document.getElementById('data-text').textContent);
+const packBase = document.body.dataset.packBase;
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...kids) => {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'class') node.className = v;
+    else if (k === 'text') node.textContent = v;
+    else node.setAttribute(k, v);
+  }
+  for (const kid of kids) node.append(kid);
+  return node;
+};
+
+const FILES = TEXT.files;
+const filesBox = $('files');
+FILES.forEach((f, i) => {
+  const input = el('input', { type: 'radio', name: 'file', id: `file-${f.id}`, value: f.file });
+  if (i === 0) input.checked = true;
+  filesBox.append(el('label', { class: 'file' }, input, el('span', {}, f.label, el('small', { text: f.about }))));
+});
+const chosen = () => {
+  const picked = filesBox.querySelector('input:checked');
+  return FILES.find((f) => f.file === picked?.value) ?? FILES[0];
+};
+$('prompt-text').textContent = TEXT.prompt;
+
+function showGet() {
+  const f = chosen();
+  const get = $('get');
+  get.textContent = '';
+  if (packBase) get.append(el('a', { href: `${packBase}${f.file}`, text: `Get ${f.file}` }), ` (${f.rows} rows, made up)`);
+  else get.append(`File: ${f.file}, from the project's pack folder (${f.rows} rows, made up).`);
+}
+
+const VERDICT = { right: 'Right', found: 'Found, not exact', missed: 'Missed', not_scored: 'Not scored' };
+const STATUS = {
+  ok: 'The reply ended with a readable JSON block.',
+  repaired: 'The JSON block had small faults (a stray comma or comment) and was repaired before scoring.',
+  cut_off: 'The reply was cut off. The complete entries before the cut were scored.',
+  none: 'No JSON answer was found in this reply, so there is nothing to score. That is "no scorable answer", not zero.',
+};
+let lastSummary = '';
+
+function render() {
+  const f = chosen();
+  const key = KEYS[f.file];
+  const text = $('reply').value;
+  $('example-tag').hidden = text !== TEXT.example;
+  const body = $('result-body');
+  body.textContent = '';
+  lastSummary = '';
+  if (!text.trim()) {
+    $('result-sub').textContent = `Statement: ${f.label}.`;
+    body.append(el('p', { class: 'empty', text: 'Paste a reply in step 3 and the scorecard appears here.' }));
+    return;
+  }
+  const r = scorer.scoreAnswer(key, text);
+  $('result-sub').textContent = `Statement: ${f.label}. ${STATUS[r.status]}`;
+  if (!r.scorable) {
+    body.append(el('p', { class: 'empty', text: 'Check that you pasted the whole reply, down to the closing brace of the JSON.' }));
+    return;
+  }
+  const scored = Object.values(r.items).filter((it) => it.verdict !== 'not_scored').length;
+  const tile = (big, of, label) => el('div', { class: 'tile' }, el('b', {}, String(big), of === null ? '' : el('i', { text: ` of ${of}` })), el('span', { text: label }));
+  body.append(el('div', { class: 'tiles' },
+    tile(r.found, scored, 'hidden things found'),
+    tile(r.right, scored, 'with the right figures'),
+    tile(r.false_alarms.length, null, r.false_alarms.length === 1 ? 'false alarm' : 'false alarms'),
+    tile(r.table.totals_right, r.table.lines, 'subscription totals right to the cent')));
+
+  const list = el('ol', { class: 'items' });
+  for (let i = 1; i <= 15; i++) {
+    const it = r.items[i];
+    list.append(el('li', {},
+      el('span', { class: 'no', text: String(i).padStart(2, '0') }),
+      el('span', { class: 'what', text: key.items[i].title }),
+      el('span', { class: `chip ${it.verdict}`, text: VERDICT[it.verdict] }),
+      el('span', { class: 'why', text: it.why })));
+  }
+  body.append(list);
+
+  const block = (title, lines) => {
+    const b = el('div', { class: 'block' }, el('h2', { text: title }));
+    if (lines.length) b.append(el('ul', {}, ...lines.map((t) => el('li', { text: t }))));
+    return b;
+  };
+  if (r.false_alarms.length) body.append(block('False alarms', r.false_alarms.map((a) => `${a.name || '(no name)'}: ${a.why}`)));
+  const notes = [];
+  notes.push(`Subscription lines listed: ${r.table.listed} of ${r.table.lines}. Number of charges right: ${r.table.times_right}. Latest price right: ${r.table.amount_right}. Last charge date right: ${r.table.last_charged_right}.`);
+  if (r.reported.same_day_pair_flagged) notes.push('It flagged the two honest same-price purchases made on one day. From the file alone nobody can tell, so this is not counted against it.');
+  if (r.reported.duplicates) notes.push(`Lines given more than once: ${r.reported.duplicates}.`);
+  if (r.reported.not_sure) notes.push(`Entries under not_sure: ${r.reported.not_sure}.`);
+  if (r.reported.unchecked_remarks) notes.push(`Free remarks that code cannot check, such as "the account went below zero": ${r.reported.unchecked_remarks}. Read those yourself.`);
+  notes.push(`Entries in the answer: ${r.reported.entries}. Left over as extra remarks: ${r.reported.extra_remarks}.`);
+  if (r.reported.rows_read !== null) notes.push(`Rows it says it read: ${r.reported.rows_read}. The file has ${key.rows}.`);
+  body.append(block('Also on the record', notes));
+
+  const who = $('which-ai').value.trim() || 'AI not stated';
+  const missed = Object.entries(r.items).filter(([, v]) => v.verdict === 'missed').map(([k]) => `${k} (${key.items[k].title})`);
+  lastSummary = [
+    `Bank statement test, ${f.file}`,
+    `Answered by: ${who}`,
+    `Found ${r.found} of ${scored} hidden things, ${r.right} with the right figures. False alarms: ${r.false_alarms.length}.`,
+    `Subscription totals right to the cent: ${r.table.totals_right} of ${r.table.lines}.`,
+    missed.length ? `Missed: ${missed.join('; ')}.` : 'Missed: none.',
+    'One run only. Scored by code.',
+  ].join('\n');
+  const said = el('span', { class: 'said', role: 'status' });
+  const copy = el('button', { type: 'button', id: 'copy-result' }, 'Copy this result as text');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(lastSummary); said.textContent = 'Copied.'; }
+    catch { said.textContent = 'Copying is blocked here. Select the text below instead.'; shown.hidden = false; }
+  });
+  const shown = el('pre', { hidden: '' });
+  shown.textContent = lastSummary;
+  body.append(el('div', { class: 'block' }, el('div', { class: 'row' }, copy, said), shown));
+}
+
+$('copy-prompt').addEventListener('click', async () => {
+  const said = $('copy-prompt-said');
+  try { await navigator.clipboard.writeText(TEXT.prompt); said.textContent = 'Copied.'; }
+  catch { said.textContent = 'Copying is blocked here. Open "Read the prompt" and copy it by hand.'; }
+});
+$('clear').addEventListener('click', () => { $('reply').value = ''; render(); $('reply').focus(); });
+$('load-example').addEventListener('click', () => {
+  $('reply').value = TEXT.example;
+  const first = $(`file-${FILES[0].id}`);
+  if (!first.checked) first.click();
+  render();
+});
+let timer;
+document.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { showGet(); render(); }, 120); });
+document.addEventListener('change', () => { showGet(); render(); });
+
+$('reply').value = TEXT.example;
+showGet();
+render();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

@@ -1,0 +1,1556 @@
+{
+ "batch": "full-1",
+ "runs": [
+  {
+   "id": "us-haiku-code-2",
+   "file": "statement-us.csv",
+   "model": "haiku",
+   "arm": "code",
+   "rep": 2,
+   "ran_code": true,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-haiku-nocode-low-1",
+   "file": "statement-us.csv",
+   "model": "haiku",
+   "arm": "nocode-low",
+   "rep": 1,
+   "ran_code": false,
+   "status": "ok",
+   "found": 15,
+   "right": 13,
+   "false_alarms": 0,
+   "totals_right": 18,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "found",
+    "10": "found",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-haiku-nocode-low-2",
+   "file": "statement-us.csv",
+   "model": "haiku",
+   "arm": "nocode-low",
+   "rep": 2,
+   "ran_code": false,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-haiku-nocode-low-3",
+   "file": "statement-us.csv",
+   "model": "haiku",
+   "arm": "nocode-low",
+   "rep": 3,
+   "ran_code": false,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-opus-code-1",
+   "file": "statement-us.csv",
+   "model": "opus",
+   "arm": "code",
+   "rep": 1,
+   "ran_code": true,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-sonnet-code-1",
+   "file": "statement-us.csv",
+   "model": "sonnet",
+   "arm": "code",
+   "rep": 1,
+   "ran_code": true,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-sonnet-code-2",
+   "file": "statement-us.csv",
+   "model": "sonnet",
+   "arm": "code",
+   "rep": 2,
+   "ran_code": true,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  },
+  {
+   "id": "us-sonnet-nocode-low-1",
+   "file": "statement-us.csv",
+   "model": "sonnet",
+   "arm": "nocode-low",
+   "rep": 1,
+   "ran_code": false,
+   "status": "ok",
+   "found": 15,
+   "right": 15,
+   "false_alarms": 0,
+   "totals_right": 20,
+   "lines": 20,
+   "items": {
+    "1": "right",
+    "2": "right",
+    "3": "right",
+    "4": "right",
+    "5": "right",
+    "6": "right",
+    "7": "right",
+    "8": "right",
+    "9": "right",
+    "10": "right",
+    "11": "right",
+    "12": "right",
+    "13": "right",
+    "14": "right",
+    "15": "right"
+   }
+  }
+ ],
+ "by_model_arm": {
+  "haiku, code": {
+   "runs": 1,
+   "scorable": 1,
+   "found": [
+    15
+   ],
+   "right": [
+    15
+   ],
+   "false_alarms": [
+    0
+   ],
+   "totals_right": [
+    20
+   ],
+   "lines": [
+    20
+   ],
+   "same_day_pair_flagged": 0,
+   "items": {
+    "1": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "haiku, nocode-low": {
+   "runs": 3,
+   "scorable": 3,
+   "found": [
+    15,
+    15,
+    15
+   ],
+   "right": [
+    13,
+    15,
+    15
+   ],
+   "false_alarms": [
+    0,
+    0,
+    0
+   ],
+   "totals_right": [
+    18,
+    20,
+    20
+   ],
+   "lines": [
+    20,
+    20,
+    20
+   ],
+   "same_day_pair_flagged": 1,
+   "items": {
+    "1": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 2,
+     "found": 1,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 2,
+     "found": 1,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "opus, code": {
+   "runs": 1,
+   "scorable": 1,
+   "found": [
+    15
+   ],
+   "right": [
+    15
+   ],
+   "false_alarms": [
+    0
+   ],
+   "totals_right": [
+    20
+   ],
+   "lines": [
+    20
+   ],
+   "same_day_pair_flagged": 1,
+   "items": {
+    "1": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "sonnet, code": {
+   "runs": 2,
+   "scorable": 2,
+   "found": [
+    15,
+    15
+   ],
+   "right": [
+    15,
+    15
+   ],
+   "false_alarms": [
+    0,
+    0
+   ],
+   "totals_right": [
+    20,
+    20
+   ],
+   "lines": [
+    20,
+    20
+   ],
+   "same_day_pair_flagged": 1,
+   "items": {
+    "1": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "sonnet, nocode-low": {
+   "runs": 1,
+   "scorable": 1,
+   "found": [
+    15
+   ],
+   "right": [
+    15
+   ],
+   "false_alarms": [
+    0
+   ],
+   "totals_right": [
+    20
+   ],
+   "lines": [
+    20
+   ],
+   "same_day_pair_flagged": 0,
+   "items": {
+    "1": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  }
+ },
+ "by_model_arm_file": {
+  "haiku, code, statement-us.csv": {
+   "runs": 1,
+   "scorable": 1,
+   "found": [
+    15
+   ],
+   "right": [
+    15
+   ],
+   "false_alarms": [
+    0
+   ],
+   "totals_right": [
+    20
+   ],
+   "lines": [
+    20
+   ],
+   "same_day_pair_flagged": 0,
+   "items": {
+    "1": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "haiku, nocode-low, statement-us.csv": {
+   "runs": 3,
+   "scorable": 3,
+   "found": [
+    15,
+    15,
+    15
+   ],
+   "right": [
+    13,
+    15,
+    15
+   ],
+   "false_alarms": [
+    0,
+    0,
+    0
+   ],
+   "totals_right": [
+    18,
+    20,
+    20
+   ],
+   "lines": [
+    20,
+    20,
+    20
+   ],
+   "same_day_pair_flagged": 1,
+   "items": {
+    "1": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 2,
+     "found": 1,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 2,
+     "found": 1,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 3,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "opus, code, statement-us.csv": {
+   "runs": 1,
+   "scorable": 1,
+   "found": [
+    15
+   ],
+   "right": [
+    15
+   ],
+   "false_alarms": [
+    0
+   ],
+   "totals_right": [
+    20
+   ],
+   "lines": [
+    20
+   ],
+   "same_day_pair_flagged": 1,
+   "items": {
+    "1": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "sonnet, code, statement-us.csv": {
+   "runs": 2,
+   "scorable": 2,
+   "found": [
+    15,
+    15
+   ],
+   "right": [
+    15,
+    15
+   ],
+   "false_alarms": [
+    0,
+    0
+   ],
+   "totals_right": [
+    20,
+    20
+   ],
+   "lines": [
+    20,
+    20
+   ],
+   "same_day_pair_flagged": 1,
+   "items": {
+    "1": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 2,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  },
+  "sonnet, nocode-low, statement-us.csv": {
+   "runs": 1,
+   "scorable": 1,
+   "found": [
+    15
+   ],
+   "right": [
+    15
+   ],
+   "false_alarms": [
+    0
+   ],
+   "totals_right": [
+    20
+   ],
+   "lines": [
+    20
+   ],
+   "same_day_pair_flagged": 0,
+   "items": {
+    "1": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 1,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  }
+ },
+ "by_file": {
+  "statement-us.csv": {
+   "runs": 8,
+   "scorable": 8,
+   "found": [
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "right": [
+    15,
+    13,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "false_alarms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "totals_right": [
+    20,
+    18,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "lines": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "same_day_pair_flagged": 3,
+   "items": {
+    "1": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "2": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "3": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "4": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "5": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "6": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "7": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "8": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "9": {
+     "right": 7,
+     "found": 1,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "10": {
+     "right": 7,
+     "found": 1,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "11": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "12": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "13": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "14": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    },
+    "15": {
+     "right": 8,
+     "found": 0,
+     "missed": 0,
+     "not_scored": 0
+    }
+   }
+  }
+ }
+}

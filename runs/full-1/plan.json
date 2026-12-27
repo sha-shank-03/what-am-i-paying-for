@@ -1,0 +1,410 @@
+[
+ {
+  "id": "us-haiku-code-1",
+  "file": "statement-us.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "us-haiku-code-2",
+  "file": "statement-us.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 2,
+  "answered": true
+ },
+ {
+  "id": "us-haiku-code-3",
+  "file": "statement-us.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "us-sonnet-code-1",
+  "file": "statement-us.csv",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 1,
+  "answered": true
+ },
+ {
+  "id": "us-sonnet-code-2",
+  "file": "statement-us.csv",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 2,
+  "answered": true
+ },
+ {
+  "id": "us-opus-code-1",
+  "file": "statement-us.csv",
+  "model": "opus",
+  "arm": "code",
+  "rep": 1,
+  "answered": true
+ },
+ {
+  "id": "us-haiku-nocode-low-1",
+  "file": "statement-us.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": true
+ },
+ {
+  "id": "us-haiku-nocode-low-2",
+  "file": "statement-us.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 2,
+  "answered": true
+ },
+ {
+  "id": "us-haiku-nocode-low-3",
+  "file": "statement-us.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 3,
+  "answered": true
+ },
+ {
+  "id": "us-sonnet-nocode-low-1",
+  "file": "statement-us.csv",
+  "model": "sonnet",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": true
+ },
+ {
+  "id": "uk-haiku-code-1",
+  "file": "statement-uk.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "uk-haiku-code-2",
+  "file": "statement-uk.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "uk-haiku-code-3",
+  "file": "statement-uk.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "uk-sonnet-code-1",
+  "file": "statement-uk.csv",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "uk-sonnet-code-2",
+  "file": "statement-uk.csv",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "uk-opus-code-1",
+  "file": "statement-uk.csv",
+  "model": "opus",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "uk-haiku-nocode-low-1",
+  "file": "statement-uk.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "uk-haiku-nocode-low-2",
+  "file": "statement-uk.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "uk-haiku-nocode-low-3",
+  "file": "statement-uk.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "uk-sonnet-nocode-low-1",
+  "file": "statement-uk.csv",
+  "model": "sonnet",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "de-haiku-code-1",
+  "file": "statement-de.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "de-haiku-code-2",
+  "file": "statement-de.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "de-haiku-code-3",
+  "file": "statement-de.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "de-sonnet-code-1",
+  "file": "statement-de.csv",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "de-sonnet-code-2",
+  "file": "statement-de.csv",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "de-opus-code-1",
+  "file": "statement-de.csv",
+  "model": "opus",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "de-haiku-nocode-low-1",
+  "file": "statement-de.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "de-haiku-nocode-low-2",
+  "file": "statement-de.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "de-haiku-nocode-low-3",
+  "file": "statement-de.csv",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "de-sonnet-nocode-low-1",
+  "file": "statement-de.csv",
+  "model": "sonnet",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "in-haiku-code-1",
+  "file": "statement-in.xlsx",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "in-haiku-code-2",
+  "file": "statement-in.xlsx",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "in-haiku-code-3",
+  "file": "statement-in.xlsx",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "in-sonnet-code-1",
+  "file": "statement-in.xlsx",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "in-sonnet-code-2",
+  "file": "statement-in.xlsx",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "in-opus-code-1",
+  "file": "statement-in.xlsx",
+  "model": "opus",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "au-haiku-code-1",
+  "file": "statement-au.pdf",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "au-haiku-code-2",
+  "file": "statement-au.pdf",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "au-haiku-code-3",
+  "file": "statement-au.pdf",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "au-sonnet-code-1",
+  "file": "statement-au.pdf",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "au-sonnet-code-2",
+  "file": "statement-au.pdf",
+  "model": "sonnet",
+  "arm": "code",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "au-opus-code-1",
+  "file": "statement-au.pdf",
+  "model": "opus",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "au-haiku-nocode-low-1",
+  "file": "statement-au.pdf",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "au-haiku-nocode-low-2",
+  "file": "statement-au.pdf",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 2,
+  "answered": false
+ },
+ {
+  "id": "au-haiku-nocode-low-3",
+  "file": "statement-au.pdf",
+  "model": "haiku",
+  "arm": "nocode-low",
+  "rep": 3,
+  "answered": false
+ },
+ {
+  "id": "au-sonnet-nocode-low-1",
+  "file": "statement-au.pdf",
+  "model": "sonnet",
+  "arm": "nocode-low",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "us-control-haiku-code-1",
+  "file": "statement-us-control.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "uk-control-haiku-code-1",
+  "file": "statement-uk-control.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "de-control-haiku-code-1",
+  "file": "statement-de-control.csv",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "in-control-haiku-code-1",
+  "file": "statement-in-control.xlsx",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ },
+ {
+  "id": "au-control-haiku-code-1",
+  "file": "statement-au-control.pdf",
+  "model": "haiku",
+  "arm": "code",
+  "rep": 1,
+  "answered": false
+ }
+]

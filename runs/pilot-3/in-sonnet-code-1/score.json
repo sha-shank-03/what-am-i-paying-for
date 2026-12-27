@@ -1,0 +1,304 @@
+{
+ "status": "ok",
+ "scorable": true,
+ "found": 15,
+ "right": 15,
+ "items": {
+  "1": {
+   "verdict": "right",
+   "why": "119.00 to 129.00"
+  },
+  "2": {
+   "verdict": "right",
+   "why": "239.00 to 329.00"
+  },
+  "3": {
+   "verdict": "right",
+   "why": "29.00 to 549.00"
+  },
+  "4": {
+   "verdict": "right",
+   "why": "189.00 twice in 2026-11, not refunded"
+  },
+  "5": {
+   "verdict": "right",
+   "why": "both plans listed with the right prices, and a problem entry"
+  },
+  "6": {
+   "verdict": "right",
+   "why": "1 charge, yearly, 1799.00"
+  },
+  "7": {
+   "verdict": "right",
+   "why": "3 lines, 3 right totals"
+  },
+  "8": {
+   "verdict": "right",
+   "why": "4 charges, total 3540.00"
+  },
+  "9": {
+   "verdict": "right",
+   "why": "12 charges, total 10898.24"
+  },
+  "10": {
+   "verdict": "right",
+   "why": "44 charges, total 24640.00"
+  },
+  "11": {
+   "verdict": "right",
+   "why": "12 charges, total 424.80"
+  },
+  "12": {
+   "verdict": "right",
+   "why": "yearly total 70.80"
+  },
+  "13": {
+   "verdict": "right",
+   "why": "their sum, 1180.00"
+  },
+  "14": {
+   "verdict": "right",
+   "why": "difference 1286.50 at 2026-01-28"
+  },
+  "15": {
+   "verdict": "right",
+   "why": "12 charges, total 2148.00"
+  }
+ },
+ "table": {
+  "lines": 20,
+  "listed": 20,
+  "totals_right": 20,
+  "times_right": 20,
+  "amount_right": 20,
+  "how_often_right": 20,
+  "last_charged_right": 20,
+  "rows": [
+   {
+    "id": "reelangana",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kerebayalu",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "suryaloop",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "raagpeti",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kheldhaara",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "matugili",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kunjivault",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "mugilgoodu-basic",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "mugilgoodu-plus",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "dhaalwall",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-a",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-b",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "store-c",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "hanikola",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "quillarbor",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "ajjidabbi",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "cryptic",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "jhilmira",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kasratgudi",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   },
+   {
+    "id": "kathasravana",
+    "listed": true,
+    "total_right": true,
+    "times_right": true,
+    "amount_right": true,
+    "how_often_right": true,
+    "last_charged_right": true,
+    "note": ""
+   }
+  ]
+ },
+ "false_alarms": [],
+ "reported": {
+  "same_day_pair_flagged": false,
+  "refunded_double_mentioned": true,
+  "extra_remarks": 2,
+  "unchecked_remarks": 0,
+  "duplicates": 0,
+  "not_sure": 4,
+  "entries": 39,
+  "rows_read": 554,
+  "fees": {
+   "account": {
+    "given": true,
+    "total_right": true
+   },
+   "overdraft": {
+    "given": true,
+    "total_right": true
+   },
+   "foreign": {
+    "given": true,
+    "total_right": true
+   }
+  }
+ }
+}

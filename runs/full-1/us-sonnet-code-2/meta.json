@@ -1,0 +1,17 @@
+{
+ "id": "us-sonnet-code-2",
+ "file": "statement-us.csv",
+ "model": "sonnet",
+ "arm": "code",
+ "rep": 2,
+ "answered": true,
+ "ran_code": true,
+ "tool_calls": 2,
+ "tools": {
+  "Read": 1,
+  "Bash": 1
+ },
+ "served_model": "claude-sonnet-5-6",
+ "output_tokens": 8817,
+ "outside_paths": []
+}
